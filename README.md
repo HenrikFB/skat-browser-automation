@@ -88,4 +88,4 @@ Open [http://localhost:3000](http://localhost:3000) to start a session.
 
 ## Disclaimer
 
-This project is a portfolio demonstration of browser automation techniques. It interacts with the Danish tax authority's public web portal. All customer data shown in the code is fictitious.
+ It interacts with the Danish tax authority's public web portal. All customer data shown in the code is fictitious.
