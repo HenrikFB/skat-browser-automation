@@ -1,0 +1,11 @@
+services:
+  automation:
+    build: .
+    ports:
+      - "3001:3001"
+      - "6080:6080"
+    environment:
+      - PORT=3001
+      - PUBLIC_URL=http://localhost:6080
+    volumes:
+      - ./data:/app/data
